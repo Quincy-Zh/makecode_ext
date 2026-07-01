@@ -1,0 +1,13 @@
+{
+    "name": "FM22x Face Recognition",
+    "description": "MakeCode extension for FM22x series face recognition module",
+    "license": "MIT",
+    "icon": "./icon.png",
+    "files": [
+        "main.ts"
+    ],
+    "dependencies": {
+        "core": "*"
+    },
+    "public": false
+}
